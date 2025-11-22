@@ -9,6 +9,7 @@ import { ContactPage } from './+pages/+public/contact-page/contact-page';
 import { DashbordPage } from './+pages/+private/dashbord-page/dashbord-page';
 import { UsersPage } from './+pages/+private/users-page/users-page';
 import { OrderPage } from './+pages/+private/order-page/order-page';
+import { LoginPage } from './+pages/+public/login-page/login-page';
 
 export const routes: Routes = [
     {path:'public',component:PublicTemplate,children:[
@@ -16,6 +17,7 @@ export const routes: Routes = [
       {path:'abute',component:AbutePage},
       {path:'products',component:ProductsPage},
       {path:'contact',component:ContactPage},
+      {path:'login',component:LoginPage},
       {path:'',redirectTo:'home',pathMatch:'prefix'},
       {path:'**',redirectTo:'home',}
     ]},
