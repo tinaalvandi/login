@@ -1,1 +1,28 @@
-<p>login-page works!</p>
+<section class="login">
+    <div>
+        <label for="username">نام کاربری</label>
+        <input #un="ngModel" [class.problem]="un.touched && username==''"  [(ngModel)]="username" id="username" type="text" placeholder="نام کاربری">
+        @if (un.touched && username=='') {
+     <label class="subtitle"> الزامی است</label>
+     }
+    </div>
+    <div>
+        <label for="password"> کلمه عبور</label>
+        <input #ps="ngModel" [class.problem]="ps.touched && password==''" [(ngModel)]="password" id="password" type="password" placeholder="کلمه عبور">
+        @if (ps.touched && password=='') {
+        <label class="subtitle"> الزامی است</label>
+        }
+    </div>
+    <div>
+        <input [(ngModel)]="remembr" id="remember" type="checkbox">
+        <label for="remember">من را به خاطر بسپار</label>
+    </div>
+    <div>
+        <button [disabled]="username=='' || password=='' " (click)="check()">ورود</button>
+    </div>
+    @if (massage!='') {
+    
+    <div class="massage">
+        {{massage}}
+    </div>}
+</section>

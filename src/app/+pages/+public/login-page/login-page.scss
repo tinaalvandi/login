@@ -1,0 +1,68 @@
+$primary-surfact: rgb(0, 149, 176);
+$normal-surface:rgb(137, 237, 255);
+
+:host{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height :60vh; ;
+}
+
+.login{
+    width:230px ;
+    background-color: white;
+    padding:1.3em ;
+    border: 1px solid gray;
+    border-radius: 0.3em;
+    box-shadow: 0 0 0.8em 0.2em gray;
+    div{
+        margin: 0.5em 0;
+        input[type=text],input[type=password]{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.4em;
+
+        }
+        input:focus{
+            outline-color:$normal-surface;
+        }
+    
+    }
+    label:not(:last-child){
+        display: block;
+    }
+    button{
+        width: 100%;
+        background-color:$primary-surfact ;
+        color: white;
+        padding: 0.4em;
+        border:none ;
+        border-radius: 0.3em;
+    }
+    button[disabled]{
+        background-color: silver;
+    }
+    button[disabled]:hover{
+        cursor:not-allowed;
+    }
+    button:hover{
+        cursor: pointer;
+    }
+}
+    .massage{
+        background-color: #ff6464;
+        color: yellow;
+        font-size: small;
+        padding: 0.4em;
+        border-radius: 0.3em;
+        text-align: center;
+    }
+
+    .problem{
+        //background-color: rgb(255, 201, 201);
+        outline: 2px solid rgb(255, 105, 105);
+    }
+.subtitle{
+    font-size: small;
+    color: gray;
+}
